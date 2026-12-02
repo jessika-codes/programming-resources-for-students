@@ -11,6 +11,7 @@ This repository is a collection of useful websites that help students learn prog
 | [Codecademy](https://www.codecademy.com/) | Interactive coding lessons |
 | [Harvard CS50](https://cs50.harvard.edu/x/) | Computer science course |
 | [The Odin Project](https://www.theodinproject.com/) | Full-stack development |
+| [Resource Planet — AI & programming (中文)](https://resources.packscena.com/categories/ai/) | Chinese-language resource index with previews, including programming materials; browsing is currently free. Individual files are shared through Quark or Baidu and may require an account. |
 
 ## 🧠 2. Coding Practice
 
